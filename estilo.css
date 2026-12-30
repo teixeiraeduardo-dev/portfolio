@@ -75,9 +75,6 @@ h1.arrive{animation-delay:.09s}.introtext.arrive{animation-delay:.18s}.cta.arriv
 .wide{grid-column:1/-1}
 .art{border-radius:23px;width:100%;height:clamp(290px,28vw,450px);overflow:hidden;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px #ffffff29,0 16px 50px #0004;transition:box-shadow .4s,transform .4s}
 .work:hover .art{transform:translateY(-5px);box-shadow:inset 0 0 0 1px #ceceff90,0 17px 50px #4433cd22}
-.soundArt{background:radial-gradient(ellipse at 67% 50%,#2c246b,#0b0c21 70%);height:clamp(340px,34vw,545px)}
-.soundArt canvas{width:100%;height:100%}
-.orbitWord{position:absolute;left:8%;display:grid}.orbitWord span{font:600 clamp(4rem,7vw,8rem) Space;letter-spacing:-.075em}.orbitWord small{font:500 .88rem Plex;letter-spacing:.33em;color:#ddd7ff;margin-left:5px}
 .launch{position:absolute;bottom:20px;right:20px;padding:11px 17px;background:#050717c9;font-size:.875rem;transition:background .3s}.work:hover .launch{background:#4c41b5}
 .caption{justify-content:space-between;align-items:start;gap:12px;margin-top:24px;flex-wrap:wrap}
 .caption h3{font-size:clamp(1.85rem,2.4vw,2.45rem);margin-bottom:9px}
@@ -165,7 +162,7 @@ input[type=color]::-webkit-color-swatch{border:0}.hex{font:500 .93rem Plex}.lock
  .scroll-link{display:none}.marquee{height:75px}.block{padding-block:78px}
  .gallery,.stack{grid-template-columns:1fr;gap:42px}.sectionTitle{margin-bottom:32px}
  .block h2{font-size:clamp(2.85rem,9vw,4.15rem)}.stack h2 br{display:none}.stack h2 br:after{content:" "}.art{height:clamp(245px,63vw,370px);border-radius:18px}
- .soundArt{height:340px}.orbitWord{left:7%;top:6%}.orbitWord span{font-size:3.25rem}.orbitWord small{font-size:.7rem}.caption{margin-top:16px}
+ .caption{margin-top:16px}
  .tags span{font-size:.8rem}.stackInfo{min-height:120px}.orbitWrap{margin-top:-28px}
  .tinyBoard strong{font-size:1.35rem}.columns{font-size:.75rem}
  .kanban{grid-template-columns:1fr}.column{min-height:90px}.palette{display:grid;grid-template-columns:1fr}
@@ -196,18 +193,19 @@ input[type=color]::-webkit-color-swatch{border:0}.hex{font:500 .93rem Plex}.lock
 .nexoLogo{width:65%;margin-bottom:5%}
 .nexoLogo svg{display:block;width:100%;height:auto}
 
-/* NexoOS em destaque, Órbita ao lado do Prisma */
+/* NexoOS em destaque, GitVision ao lado do Prisma */
 .wide .nexoArt{height:clamp(340px,34vw,545px);justify-content:flex-start}
 .wide .nexoLogo{width:32%;margin:0 0 0 6%}
 .nexoShot{position:absolute;left:45%;top:13%;width:68%;height:auto;border-radius:14px;box-shadow:0 0 0 1px #ffffff2e,0 26px 70px #000a;transition:transform .5s}
 .wide:hover .nexoShot{transform:translateX(-10px)}
-.work:not(.wide) .soundArt{height:clamp(290px,28vw,450px)}
-.work:not(.wide) .orbitWord{top:9%}
-.work:not(.wide) .orbitWord small{display:none}
-.work:not(.wide) .orbitWord span{font-size:clamp(3rem,4.6vw,5rem)}
 @media(max-width:799px){
  .wide .nexoArt{height:clamp(330px,88vw,560px)}
  .wide .nexoLogo{position:absolute;top:11%;left:7%;width:56%;margin:0}
  .nexoShot{left:7%;top:35%;width:125%;border-radius:10px}
- .work:not(.wide) .soundArt{height:clamp(245px,63vw,370px)}
 }
+
+/* Cartão do GitVision: mesmas cores do site do projeto */
+.cityArt{background:#7f08b5}
+.cityArt img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%;transition:transform .5s}
+.work:hover .cityArt img{transform:scale(1.03)}
+.cityWord{position:absolute;left:8%;top:7%;font:600 clamp(2.5rem,4vw,4.2rem)/1 Space;letter-spacing:-.07em;color:#f1fda2}

@@ -9,7 +9,7 @@ Site pessoal com meus projetos em Java, Spring Boot, React e TypeScript.
 ## O que tem no site
 
 - **NexoOS:** [página do projeto](https://portfolio-eduardo-nexoos.vercel.app/nexoos.html) com a arquitetura, os problemas resolvidos e os testes. O código está em [teixeiraeduardo-dev/nexoos](https://github.com/teixeiraeduardo-dev/nexoos).
-- **Órbita:** estúdio de som ambiente com visual animado, feito com Web Audio e Canvas.
+- **GitVision:** [site](https://gitvision-sooty.vercel.app/) que transforma repositórios do GitHub em cidades 3D, feito com React, TypeScript e Three.js. O código está em [teixeiraeduardo-dev/gitvision](https://github.com/teixeiraeduardo-dev/gitvision).
 - **Prisma:** ferramenta para montar paletas de cores.
 - **Crachá 3D:** dá para arrastar e virar, feito com Three.js.
 
